@@ -33,6 +33,7 @@ public isolated client class Client {
     # + return - The `mpm:Client` or an `mpm:Error` if the initialization failed
     public isolated function init(*ConnectionConfig configs) returns Error? {
         aws:logInsecureClientConfig(configs?.secureSocket, "aws.marketplace.mpm");
+        aws:logInsecureClientConfig(configs?.credentialProviderConfig?.secureSocket, "aws.marketplace.mpm");
         return self.externInit(configs);
     }
 

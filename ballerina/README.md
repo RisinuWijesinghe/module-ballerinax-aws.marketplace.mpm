@@ -137,6 +137,7 @@ mpm:Client mpm = check new ({
 | `timeout` | `decimal` | Connection and read timeout in seconds |
 | `retryConfig` | `aws:RetryConfig` | Retry `count`, `interval`, `maxWaitInterval` and `statusCodes` |
 | `poolConfig` | `aws:PoolConfig` | HTTP connection pool limits |
+| `credentialProviderConfig` | `aws:ClientConfig` | Settings for the STS/SSO calls of the credential provider only (assume-role, web identity and IAM Identity Center). When set, they are used as given instead of the fields above, with no field-by-field merge: a field left out gets the AWS SDK default, and `{}` means no proxy, TLS or other overrides. When not set, those calls use the fields above. Use it when the credential calls need another route, CA or timeout than Marketplace Metering Service, for example STS through a VPC endpoint while Marketplace Metering Service goes through a proxy. It is validated at initialization and ignored for credentials that make no STS/SSO calls |
 
 ```ballerina
 mpm:Client mpm = check new ({
