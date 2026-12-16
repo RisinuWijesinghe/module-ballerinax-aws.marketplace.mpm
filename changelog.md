@@ -10,8 +10,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - Add `credentialProviderConfig` to `ConnectionConfig`: client settings for the STS and SSO calls of the credential provider, used as given instead of the connection's settings when set
 
 ### Changed
-- Requires Ballerina Swan Lake Update 13 (2201.13.0) or later, as `ballerinax/aws` 1.2.1 does.
-- Upgrade the AWS SDK for Java to 2.42.0 and `ballerinax/aws` to 1.2.1.
+- Requires Ballerina Swan Lake Update 13 (2201.13.0) or later, as `ballerinax/aws` 1.2.2 does.
+- Upgrade the AWS SDK for Java to 2.42.0 and `ballerinax/aws` to 1.2.2.
 - Bundle `commons-codec`, which the SDK's HTTP client needs for proxy authentication.
 
 ## [1.0.0] - 2026-07-31
